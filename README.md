@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Bintang Ula</h1>
+<h3 align="center">Informatics Student | AI & Data Science Enthusiast</h3>
 
-<!--
-**bintangula23/bintangula23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Informatics Student at Brawijaya University  
+- 🤖 Interested in **Artificial Intelligence & Data Science**  
+- 📚 Currently learning **Machine Learning & AI Systems**  
+- 🎯 Goal: Building AI solutions for social impact  
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="www.linkedin.com/in/bintang-ula-20879a289">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/](https://www.instagram.com/bintang_ulacahya/">
+<img src="https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+</p>
+
+---
+
+⭐️ From [USERNAME](https://github.com/USERNAME)
